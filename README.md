@@ -11,6 +11,14 @@ a true 16-point large print size. This repo shares the generator and
 12 of the themes so anyone can make their own puzzles. The book itself,
 its cover and its full 70-theme word lists stay with the book.
 
+## Try it in your browser
+
+No Python needed: open the generator as a web page and play a puzzle
+right away, with all 12 themes, a Show Solution button, and a box
+for your own words.
+
+**[Play the Large Print Word Search in your browser](https://muse.ai/s/large-print-word-search-generator-exu73wxqxexosxv2/l1Orv-HX0nx28tfUt6v8eh6Z04yKP5BFdr12fPhf8CA)**
+
 ## Use it
 
 No install needed, Python 3.9 or newer:
